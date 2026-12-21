@@ -1,4 +1,4 @@
-name: Build BLACKWARD
+name: BLACKWARD-build
 
 on:
   workflow_dispatch:
