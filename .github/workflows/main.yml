@@ -1,4 +1,5 @@
-name: BLACKWARD-build
+
+name: Build BLACKWARD
 
 on:
   workflow_dispatch:
@@ -16,7 +17,7 @@ jobs:
           node-version: 20
 
       - name: Install packages
-        run: run: npm install --legacy-peer-deps
+        run: npm install --legacy-peer-deps
 
       - name: Build game
         run: npm run build
@@ -26,3 +27,4 @@ jobs:
         with:
           name: BLACKWARD-build
           path: dist/
+          
