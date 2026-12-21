@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-user-select: none;
+    user-select: none;
+    background-color: #050607;
+    color: #e8e4dc;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtle-breathe {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 0.96;
+  }
+}
+
+@keyframes horror-shake {
+  0% { transform: translate(0, 0); }
+  15% { transform: translate(-5px, 3px); }
+  30% { transform: translate(6px, -4px); }
+  45% { transform: translate(-4px, -5px); }
+  60% { transform: translate(5px, 4px); }
+  75% { transform: translate(-3px, 2px); }
+  100% { transform: translate(0, 0); }
+}
+
+.animate-horror-shake {
+  animation: horror-shake 0.32s linear infinite;
+}
+
+/* Locker vent slats vignette — pure CSS gradients, zero backdrop-blur */
+.locker-slats {
+  background:
+    linear-gradient(90deg, #030405 0%, #030405 12%, transparent 16%, transparent 84%, #030405 88%, #030405 100%),
+    repeating-linear-gradient(
+      180deg,
+      rgba(2, 3, 4, 0.96) 0px,
+      rgba(2, 3, 4, 0.96) 36px,
+      rgba(0, 0, 0, 0.08) 38px,
+      rgba(0, 0, 0, 0.08) 64px,
+      rgba(2, 3, 4, 0.96) 66px
+    );
+}
+
+/* Under-bed hiding frame mask — dark mattress edge overhead, narrow floor gap below */
+.under-bed-mask {
+  background:
+    linear-gradient(90deg, rgba(2, 3, 4, 0.94) 0%, transparent 14%, transparent 86%, rgba(2, 3, 4, 0.94) 100%),
+    linear-gradient(180deg, #020304 0%, #020304 34%, rgba(2, 3, 4, 0.72) 41%, rgba(0, 0, 0, 0.04) 49%, rgba(0, 0, 0, 0.04) 76%, rgba(2, 3, 4, 0.88) 90%, #020304 100%);
+}
+
