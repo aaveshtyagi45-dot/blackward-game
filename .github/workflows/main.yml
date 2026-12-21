@@ -16,7 +16,7 @@ jobs:
           node-version: 20
 
       - name: Install packages
-        run: npm install
+        run: run: npm install --legacy-peer-deps
 
       - name: Build game
         run: npm run build
